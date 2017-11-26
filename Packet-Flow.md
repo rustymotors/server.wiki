@@ -1,5 +1,3 @@
-Welcome to the mco-server wiki!
-
 We start in MCServer. In main, of course, because that's where sane programs start
 
 `ConnectionInfo *myOCI;`
