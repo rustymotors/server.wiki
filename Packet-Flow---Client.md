@@ -80,5 +80,11 @@ Example packet:
 f9 aa 66 b3 1a 3b 9b ed f1 ec cf 6a
 ```
 
+## MCOTS
 
+An example packet looks like this
+
+```
+3000544f4d430300000008436134c38dbe0cc21b2b9619c7cfc4b94e26459fbb3923b5c9c052cd031c50650111160561bcfb
+```
 
