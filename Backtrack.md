@@ -56,6 +56,7 @@ if (comp->header.mcosig == *(unsigned long*)MCO_SIG_VAL)
 
 if (con->status == ACTIVE || con->status == SOFT_KILL)
 
+
 void SocketMgrCompletion::DoIncomming()
 
 mgr->DoIncomming();	// get back into the class!
