@@ -56,6 +56,10 @@ if (comp->header.mcosig == *(unsigned long*)MCO_SIG_VAL)
 
 if (con->status == ACTIVE || con->status == SOFT_KILL)
 
+con = comp->con;
+
+Connection *con;
+CompData	*comp;
 
 void SocketMgrCompletion::DoIncomming()
 
